@@ -13,9 +13,9 @@
 
 ## 素材
 
-- 人物（`images/miku-*.png`）：AI 生成，从概念稿里提取、补全，青简裁剪缩放后使用。
+- 人物（`images/miku-*.png`）：初音未来的二次创作，形象的权利归 Crypton Future Media。AI 生成概念稿，再提取、补全、裁剪缩放。按 [Piapro Character License](https://piapro.net/intl/en_for_creators.html)（PCL）免费分发，只能用于非商业用途。
 - 边框、角标、音柱、音符、各个图标（`images/*.svg`）：照着概念稿重画的矢量图。
-- 随主题以 GPL-3.0-or-later 发布。
+- `theme.json` 与 SVG 按 GPL-3.0-or-later 发布；人物图按 PCL，不随 GPL 授出。权利人要求时我们会移除这个主题。
 
 ## 更新记录
 

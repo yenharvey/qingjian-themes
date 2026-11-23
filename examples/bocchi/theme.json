@@ -5,7 +5,7 @@
     "id": "bocchi",
     "name": "波奇酱",
     "author": "青简",
-    "license": "GPL-3.0-or-later",
+    "license": "GPL-3.0-or-later AND LicenseRef-Character",
     "appearance": "light",
     "description": "粉色双层边框与音频线，波奇酱抱着吉他趴在窗口边上",
     "version": "1.1.0",

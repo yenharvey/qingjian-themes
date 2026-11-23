@@ -5,7 +5,7 @@
     "id": "miku",
     "name": "初音未来",
     "author": "青简",
-    "license": "GPL-3.0-or-later",
+    "license": "GPL-3.0-or-later AND LicenseRef-PCL",
     "appearance": "light",
     "description": "青色切角边框与音柱，初音未来趴在窗口边上陪你打字",
     "version": "1.1.0",

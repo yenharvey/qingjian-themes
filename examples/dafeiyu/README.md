@@ -13,9 +13,9 @@
 
 ## 素材
 
-- 人物（`images/girl-*.png`）：AI 生成，从概念稿里提取、补全，青简裁剪缩放后使用。
+- 人物（`images/girl-*.png`）：DeepSeek 女仆鲸鱼娘「大肥鱼」的二次创作。鲸鱼娘形象原作为[上善无形](https://space.bilibili.com/4456176)，女仆版二次设计为 [ZipZipPipe](https://space.bilibili.com/4168597)（据[蓝色大肥鱼档案馆](https://fisharchive.cc/characters)）。照这版设计用 AI 生成概念稿，再提取、补全、裁剪缩放，与原图不同。原设计按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 授权，这几张图按同一许可发布，只能用于非商业用途。
 - 鲸鱼、气泡、水波、爱心、对白框、各个图标（`images/*.svg`）：照着概念稿重画的矢量图。
-- 随主题以 GPL-3.0-or-later 发布。
+- `theme.json` 与 SVG 按 GPL-3.0-or-later 发布；人物图按 CC BY-NC-SA 4.0，不随 GPL 授出。DeepSeek 是深度求索的商标，这个主题与深度求索无关。权利人要求时我们会移除这个主题。
 
 ## 更新记录
 
